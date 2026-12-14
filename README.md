@@ -23,7 +23,7 @@ Selected projects and technical work will be documented here as they are complet
 ## Hands-on Learning
 
 - **TryHackMe – Advent of Cyber 2026:** Practical cybersecurity challenges and exercises.
-- **PingMyNetwork – ADvent of Networking 2026:** Hands-on networking exercises and learning.
+- **PingMyNetwork – Advent of Networking 2026:** Hands-on networking exercises and learning.
 
 ## Education and Professional Development
 
