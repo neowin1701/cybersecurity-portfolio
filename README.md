@@ -1,6 +1,3 @@
-# cybersecurity-portfolio
-Cybersecurity project, technical documentation, and hands-on-training
-
 # Cybersecurity Portfolio
 
 Welcome to my cybersecurity portfolio. This repository serves as an index of my hands-on projects, technical documentation, and ongoing development in cybersecurity.
