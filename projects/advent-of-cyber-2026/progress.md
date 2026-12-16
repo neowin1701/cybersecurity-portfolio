@@ -23,7 +23,7 @@ Detailed technical documentation will be reserved for selected exercises that de
 | 13 | Neighbourhood Watch | Completed |SOC Alerts |
 | 14 | The Pickpocket | Completed |Browser Credential Storage |
 | 15 | Who Turned out the Lights? | Completed |Wireshark and PCAP Analysis |
-| 16 | To be determined | Not Started | |
+| 16 | Footprints in the Snow | Completed |SSH Brute-Force Attacks and Linux Authentication Log Analysis |
 | 17 | To be determined | Not Started | |
 | 18 | To be determined | Not Started | |
 | 19 | To be determined | Not Started | |
@@ -36,9 +36,9 @@ Detailed technical documentation will be reserved for selected exercises that de
 
 ## Completion Summary
 
-- **Days completed:** 15 / 24
-- **Days remaining:** 9
-- **Detailed writeups published:** 0
+- **Days completed:** 16 / 24
+- **Days remaining:** 8
+- **Detailed writeups published:** 2
 
 ---
 
