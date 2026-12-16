@@ -16,13 +16,13 @@ Detailed technical documentation will be reserved for selected exercises that de
 | 06 | hLLM Alone | Completed |AI & LLM Fundamentals |
 | 07 | Home (Page) Alone | Completed |Webpage Fundamentals |
 | 08 | Behind Every Door | Completed |Directory Brute-Forcing with GoBuster |
-| 09 | Next Door Neighbour | Completed | |
+| 09 | Next Door Neighbour | Completed |IDOR and Broken Access Control |
 | 10 | Let Myself In | Completed |SQL Injection and Authentication Bypass |
 | 11 | Say the Magic Words | Completed |AI Prompt Injection |
 | 12 | Last Cookie Standing | Completed |Race Condition and Concurrent Requests |
 | 13 | Neighbourhood Watch | Completed |SOC Alerts |
 | 14 | The Pickpocket | Completed |Browser Credential Storage |
-| 15 | To be determined | Not Started | |
+| 15 | Who Turned out the Lights? | Completed |Wireshark and PCAP Analysis |
 | 16 | To be determined | Not Started | |
 | 17 | To be determined | Not Started | |
 | 18 | To be determined | Not Started | |
@@ -36,8 +36,8 @@ Detailed technical documentation will be reserved for selected exercises that de
 
 ## Completion Summary
 
-- **Days completed:** 14 / 24
-- **Days remaining:** 10
+- **Days completed:** 15 / 24
+- **Days remaining:** 9
 - **Detailed writeups published:** 0
 
 ---

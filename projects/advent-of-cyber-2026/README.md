@@ -39,7 +39,8 @@ See [Progress Tracker](progress.md).
 
 ## Selected Exercise Writeups
 
-Individual writeups will be linked here as they are completed and reviewed.
+- [Day 15 – Who Turned Out the Lights?](writeups/day-15-who-turned-out-the-lights.md)
+
 
 ## Overall Lessons Learned
 
