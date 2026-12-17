@@ -24,7 +24,7 @@ Detailed technical documentation will be reserved for selected exercises that de
 | 14 | The Pickpocket | Completed |Browser Credential Storage |
 | 15 | Who Turned out the Lights? | Completed |Wireshark and PCAP Analysis |
 | 16 | Footprints in the Snow | Completed |SSH Brute-Force Attacks and Linux Authentication Log Analysis |
-| 17 | To be determined | Not Started | |
+| 17 | Unwrap the Evidence | Completed |Digital Forensics and File Identification |
 | 18 | To be determined | Not Started | |
 | 19 | To be determined | Not Started | |
 | 20 | To be determined | Not Started | |
@@ -36,8 +36,8 @@ Detailed technical documentation will be reserved for selected exercises that de
 
 ## Completion Summary
 
-- **Days completed:** 16 / 24
-- **Days remaining:** 8
+- **Days completed:** 17 / 24
+- **Days remaining:** 7
 - **Detailed writeups published:** 2
 
 ---

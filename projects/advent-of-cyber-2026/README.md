@@ -41,6 +41,7 @@ See [Progress Tracker](progress.md).
 
 - [Day 15 – Who Turned Out the Lights?](writeups/day-15-who-turned-out-the-lights.md)
 - [Day 16 – Footprints in the Snow](writeups/day-16-footprints-in-the-snow.md)
+- [Day 17 - Unwrap the Evidence](writeups/day-17-unwrap-the-evidence.md)
 
 ## Overall Lessons Learned
 
