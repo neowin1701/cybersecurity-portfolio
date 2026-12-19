@@ -25,8 +25,8 @@ Detailed technical documentation will be reserved for selected challenges that d
 | 14 | The Wrong Addresses in the Rooms | Completed |Rogue DHCP server detection and DHCP troubleshooting |
 | 15 | Someone Renamed a Switch | Completed |Switch administration, user account management, and configuration security |
 | 16 | The Empty Backups Folder | Completed |Switch configuration backups and restoration procedures |
-| 17 | To be determined | Not Started | |
-| 18 | To be determined | Not Started | |
+| 17 | The Free Upgrade | Completed |Cisco router ACL configuration, traffic filtering, and rule ordering for network access control |
+| 18 | The Full Hotel | Completed |NAT configuration, PAT (NAT overload), and troubleshooting shared public IP connectivity |
 | 19 | To be determined | Not Started | |
 | 20 | To be determined | Not Started | |
 | 21 | To be determined | Not Started | |
