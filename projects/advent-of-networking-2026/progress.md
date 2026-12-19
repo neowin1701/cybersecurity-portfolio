@@ -36,8 +36,8 @@ Detailed technical documentation will be reserved for selected challenges that d
 
 ## Completion Summary
 
-- **Days completed:** 16 / 24
-- **Days remaining:** 8
+- **Days completed:** 18 / 24
+- **Days remaining:** 6
 - **Detailed writeups published:** 0
 
 ---
