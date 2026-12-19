@@ -25,7 +25,7 @@ Detailed technical documentation will be reserved for selected exercises that de
 | 15 | Who Turned out the Lights? | Completed |Wireshark and PCAP Analysis |
 | 16 | Footprints in the Snow | Completed |SSH Brute-Force Attacks and Linux Authentication Log Analysis |
 | 17 | Unwrap the Evidence | Completed |Digital Forensics and File Identification |
-| 18 | To be determined | Not Started | |
+| 18 | Homemade | Completed | Living off the Land |
 | 19 | To be determined | Not Started | |
 | 20 | To be determined | Not Started | |
 | 21 | To be determined | Not Started | |
@@ -36,9 +36,9 @@ Detailed technical documentation will be reserved for selected exercises that de
 
 ## Completion Summary
 
-- **Days completed:** 17 / 24
-- **Days remaining:** 7
-- **Detailed writeups published:** 2
+- **Days completed:** 18 / 24
+- **Days remaining:** 6
+- **Detailed writeups published:** 4
 
 ---
 
